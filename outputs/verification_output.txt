@@ -1,0 +1,13 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'Counterstream.mass_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counterstream.radius_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counterstream.hessian_vv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counterstream.curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counterstream.bootstrap_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counterstream.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Counterstream.curvature_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc0047.py) ===
+PASS: 10 symbolic identities, 80 tensor contractions, 39 horizon cases, 1105 shell cases, 18 scale cases
+PASS: three equation mutations, four inadmissible exponents, vacuum and one-stream controls
+Scope: algebra and sample values only. No global evolution is certified.
